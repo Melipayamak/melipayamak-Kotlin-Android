@@ -516,4 +516,4 @@ class RestClientAsync(private val UserName: String, private val Password: String
 }
 
 
-class MPRestTaskParams(var url: URL, var values: Hashtable<String, String>)
+class MPRestTaskParams(var url: URL, var values: Hashtable<String?, Any?>)
