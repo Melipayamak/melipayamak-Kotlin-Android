@@ -1,5 +1,11 @@
 # melipayamak Kotlin Android
 
+![Android](https://img.shields.io/badge/Android-SDK-3DDC84?logo=android&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Kotlin](https://img.shields.io/badge/Kotlin-1.3%2B-7F52FF?logo=kotlin&logoColor=white)
+![Android API](https://img.shields.io/badge/API-15%2B-3DDC84?logo=android&logoColor=white)
+
+
 <div dir='rtl'>
 
 ### معرفی وب سرویس ملی پیامک
